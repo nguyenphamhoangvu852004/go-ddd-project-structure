@@ -1,0 +1,6 @@
+{"level":"INFO","timestamp":"2025-07-31T12:11:16.386+0700","caller":"logger/logger.go:49","msg":"test","test":"hello world"}
+{"level":"INFO","timestamp":"2025-07-31T12:13:23.188+0700","caller":"logger/logger.go:49","msg":"test","test":"hello world"}
+{"level":"INFO","timestamp":"2025-07-31T12:13:23.190+0700","caller":"initialize/mysqlc.go:21","msg":"Init mysql..."}
+{"level":"INFO","timestamp":"2025-07-31T12:13:23.190+0700","caller":"initialize/mysqlc.go:28","msg":"MysqlPool Initialize Successfully"}
+{"level":"INFO","timestamp":"2025-07-31T12:13:23.205+0700","caller":"initialize/redis.go:27","msg":"Redis Initialize Successfully"}
+{"level":"INFO","timestamp":"2025-07-31T12:13:23.208+0700","caller":"initialize/redis.go:43","msg":"Hello Redis"}
